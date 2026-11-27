@@ -1,0 +1,16 @@
+{
+  "name": "lektion-6-starter",
+  "version": "1.0.0",
+  "description": "Starter-projekt för Lektion 6 — Kryptering & Vault",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-vault": "^0.13.0"
+  }
+}

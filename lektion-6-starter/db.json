@@ -1,0 +1,29 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Anna Lindström",
+      "email": "75239e62fbc3b76d92b932e0:22245efd28af2370d293809d954d51d7:f2386b2a1e6ea6881aa5c29c6f78998f8b4ae1218663f21699b1",
+      "phone": "af65f182d126cd8790cbf9d2:ecac675071047d0df721d7ac26a43426:dbc7cf9ed023f91395a3f19d3f",
+      "address": "Storgatan 12, 111 22 Stockholm",
+      "created_at": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Erik Johansson",
+      "email": "0bb1f38ec01d704049b3dee3:c5bd4f8feaeb0b447edac60b1b076518:674d8e9ae48c7cef2e503f1034b221d32622",
+      "phone": "760c9f0720712dfaebf59ff7:8d908f277cb312150d9ff25c170fda18:a9cec7d619c80af5949903a833",
+      "address": "Vasagatan 8B, 411 24 Göteborg",
+      "created_at": "2024-02-03T14:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Maria Svensson",
+      "email": "85a28989eff30e1d3e233766:111de9bed67ca2f5f5062ed6667ebeb1:ce3b60a86f19b2ec04805566b1594d8037fe7f2b7465e9683398",
+      "phone": "39c4bf47ce60303655d69f9f:aee5f702c1f4fe2047bb7245f2c7a65b:7396a37a97826118977f353f78",
+      "address": "Luntmakargatan 23, 113 51 Stockholm",
+      "created_at": "2024-03-20T09:45:00.000Z"
+    }
+  ],
+  "next_id": 5
+}
